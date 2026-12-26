@@ -315,3 +315,5 @@ develop presets	Rename Preset	Preset umbenennen
 	{app} {version} is available with the latest features and bug fixes.	{app} {version} ist verfügbar, mit neuen Funktionen und Fehlerbehebungen.
 	{app} {version} is the newest version available.	{app} {version} ist die neueste Version.
 	{title}: {line}	{title}: {line}
+	Loupe Background	Lupenhintergrund
+	Theme Color	Farbe des Designs
