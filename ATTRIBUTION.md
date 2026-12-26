@@ -2382,3 +2382,8 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+## PdfCraft: German print and keyboard-shortcut labels (pdfcraft#8948)
+
+The eight German rows use the wording suggested by the reporter in
+[PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance.
+No other product's localisation was consulted; no native-speaker review is recorded.
