@@ -2392,5 +2392,6 @@ reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
 ## PdfCraft: German print and keyboard-shortcut labels (pdfcraft#8948)
 
 The eight German rows use the wording suggested by the reporter in
-[PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance.
-No other product's localisation was consulted; no native-speaker review is recorded.
+[PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance,
+except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
+localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
