@@ -15,7 +15,7 @@
 	  Fixed date (empty = update automatically):	  Data fissa (vuoto = aggiorna automaticamente):
 	  Footer text:	  Testo del piè di pagina:
 	  Format:	  Formato:
-	  Present  	Presenta
+	  Present  	  Presenta  
 	 (not checked)	 (non controllato)
 	 (notes)	 (note)
 	 — Edited	 — Modificato
@@ -149,7 +149,7 @@
 	All Borders	Tutti i bordi
 	All caps	Tutto maiuscolo
 	All slides	Tutte le diapositive
-	All slides on	Tutte le diapositive attivo
+	All slides on	Tutte le diapositive: attivo
 	Alt Text	Testo alternativo
 	Alt text	Testo alternativo
 	Alt\nText	Testo\nalternativo
@@ -779,7 +779,7 @@
 	From the top-left corner of the slide	Dall'angolo in alto a sinistra della diapositiva
 	From top left	Dall’alto a sinistra
 	From top right	Dall’alto a destra
-	From\nBeginning	Dall'\ninizio
+	From\nBeginning	Dall'inizio
 	From\nCurrent Slide	Dalla diapositiva\ncorrente
 	Full Page Slides	Diapositive a pagina intera
 	Funnel	Imbuto
@@ -819,12 +819,12 @@
 	Handout Master	Schema dispense
 	Handout Placeholders	Segnaposto dispense
 	Handout\nMaster	Schema\ndispense
-	Handouts (1 slide per page)	Stampati (1 diapositiva per pagina)
-	Handouts (2 slides per page)	Stampati (2 diapositive per pagina)
-	Handouts (3 slides per page)	Stampati (3 diapositive per pagina)
-	Handouts (4 slides per page)	Stampati (4 diapositive per pagina)
-	Handouts (6 slides per page)	Stampati (6 diapositive per pagina)
-	Handouts (9 slides per page)	Stampati (9 diapositive per pagina)
+	Handouts (1 slide per page)	Dispense (1 diapositiva per pagina)
+	Handouts (2 slides per page)	Dispense (2 diapositive per pagina)
+	Handouts (3 slides per page)	Dispense (3 diapositive per pagina)
+	Handouts (4 slides per page)	Dispense (4 diapositive per pagina)
+	Handouts (6 slides per page)	Dispense (6 diapositive per pagina)
+	Handouts (9 slides per page)	Dispense (9 diapositive per pagina)
 	Hanging	Sporgente
 	Harbor	Porto
 	Hard edge	Bordo netto
@@ -874,7 +874,7 @@
 	Illustrations	Illustrazioni
 	Import translation	Importa traduzione
 	Importing a translation needs a file picker, which this window doesn't have.	Per importare una traduzione serve una finestra di selezione file, che questa finestra non ha.
-	In	Dentro
+	In	Verso l'interno
 	In Bounce	Ingresso con rimbalzo
 	In with Bounce	Ingresso con rimbalzo
 	Include hidden slides	Includi diapositive nascoste
@@ -1016,7 +1016,7 @@
 	Loop until Stopped	Ripeti fino all'arresto
 	Loops	Cicli
 	Loose	Largo
-	MIT OR Apache-2.0 · © 2026 ArtCraft Team and the DeckCraft contributors	MIT OPPURE Apache-2.0 · © 2026 ArtCraft Team e i collaboratori di DeckCraft
+	MIT OR Apache-2.0 · © 2026 ArtCraft Team and the DeckCraft contributors	MIT OR Apache-2.0 · © 2026 ArtCraft Team e i collaboratori di DeckCraft
 	Mail	Posta
 	Manage Presentation	Gestisci presentazione
 	Map	Mappa
@@ -1176,7 +1176,7 @@
 	Open file location	Apri percorso del file
 	Open from	Apri da
 	Open presenter window	Apri finestra del relatore
-	Open source under MIT OR Apache-2.0. Not affiliated with Microsoft.	Open source con licenza MIT OPPURE Apache-2.0. Non affiliato a Microsoft.
+	Open source under MIT OR Apache-2.0. Not affiliated with Microsoft.	Open source con licenza MIT OR Apache-2.0. Non affiliato a Microsoft.
 	Opened the presentation as a PDF to print	Presentazione aperta come PDF da stampare
 	Opening {name}…	Apertura di {name}…
 	Opens in PowerPoint and other presentation apps	Si apre in PowerPoint e in altre app di presentazioni
@@ -1187,7 +1187,7 @@
 	Origami	Origami
 	Orthographic front	Ortografica frontale
 	Other Sound…	Altro suono…
-	Out	Fuori
+	Out	Verso l'esterno
 	Out Bounce	Uscita con rimbalzo
 	Out with Bounce	Uscita con rimbalzo
 	Outer	Esterno
@@ -1906,7 +1906,7 @@
 	Width (in):	Larghezza (pollici):
 	Width (pixels):	Larghezza (pixel):
 	Width ({abbr}):	Larghezza ({abbr}):
-	Width: 	Larghezza:
+	Width: 	Larghezza: 
 	Width: enter {min} to {max} pixels	Larghezza: inserisci un valore da {min} a {max} pixel
 	Wind	Vento
 	Window title bar	Barra del titolo della finestra
