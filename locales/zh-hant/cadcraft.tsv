@@ -1,9 +1,16 @@
-# CADCraft Traditional Chinese (Taiwan) interface catalog — original translations.
-# License: MIT OR Apache-2.0 (the repository LICENSE-MIT and LICENSE-APACHE).
-# Written from CADCraft's English strings; no proprietary translations were copied.
-# UTF-8: context<TAB>English source<TAB>Traditional Chinese translation.
-# Empty context = ordinary label; @plural = one|other forms with {n}.
-# Command IDs, typed keywords, technology/product names and user data stay unchanged.
+# Traditional Chinese (zh-hant) interface catalog for CADCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
 	  Cancel  	  取消  
 	  OK  	  確定  
 	 or [	 或 [
