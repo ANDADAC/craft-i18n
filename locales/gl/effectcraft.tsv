@@ -893,7 +893,7 @@
 	No More Than (Seconds)	Non máis de (segundos)
 	No Motion Path	Sen traxectoria de movemento
 	No Output Simulation	Sen simulación de saída
-	No Track Matte	Sen mate de seguimento
+	No Track Matte	Sen mate de pista
 	No audio layer selected	Non hai ningunha capa de son seleccionada
 	No background jobs running	Non hai tarefas en segundo plano en execución
 	No composition markers	Non hai marcadores de composición
@@ -1472,8 +1472,8 @@
 	Track Camera	Seguimento de cámara
 	Track Mask	Seguimento de máscara
 	Track Mask:	Seguimento de máscara:
-	Track Matte	Máscara de seguimento
-	Track Matte pick whip: drag onto a layer	Selector de máscara de seguimento: arrastre sobre unha capa
+	Track Matte	Mate de pista
+	Track Matte pick whip: drag onto a layer	Selector de mate de pista: arrastre sobre unha capa
 	Track Motion	Seguimento de movemento
 	Track Name	Nome da pista
 	Track Name:	Nome da pista:
