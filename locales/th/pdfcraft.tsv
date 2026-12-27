@@ -1604,6 +1604,7 @@ animation effects	On	เปิด
 	Other elements that require alternate text	องค์ประกอบอื่นที่ต้องมีข้อความแสดงแทน
 	Otherwise, ask on the first save after a signature is placed	หรือถามเมื่อบันทึกครั้งแรกหลังจากวางลายเซ็น
 	Outdent	ลดการเยื้อง
+	Outline	เส้นขอบ
 	Outline colour:	สีเส้นขอบ:
 	Output appears here.	ผลลัพธ์จะแสดงที่นี่
 	Output folder	โฟลเดอร์ผลลัพธ์
@@ -2307,6 +2308,7 @@ certificate	Subject	เจ้าของใบรับรอง
 	Switch the scanner off and on again, wait until it is ready, then choose Try again.	Switch the scanner off and on again, wait until it is ready, then choose Try again.
 	Switch to List view to change the pages it takes.	สลับไปมุมมองรายการเพื่อเปลี่ยนหน้าที่จะใช้
 	Switch to two-page view first to show the cover page	สลับเป็นมุมมองสองหน้าก่อนเพื่อแสดงหน้าปก
+	System	ตามระบบ
 	System font	ฟอนต์ของระบบ
 	System print dialog…	กล่องโต้ตอบการพิมพ์ของระบบ…
 	Tab order	ลำดับแท็บ
