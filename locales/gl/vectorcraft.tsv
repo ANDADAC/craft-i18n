@@ -476,7 +476,7 @@ swatch	Aqua	Auga
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	rexeitouse a ruta de automatización: percorrido ascendente por baixo dun cartafol que non existe: {path}
 @msg	automation path rejected: path is empty	rexeitouse a ruta de automatización: a ruta está baleira
 @msg	automation path rejected: reserved device names are not allowed: {path}	rexeitouse a ruta de automatización: non se permiten nomes de dispositivo reservados: {path}
-	Average…	Aliñamento…
+	Average…	Promediar…
 	Away from the Line	Lonxe da liña
 	Axis	Eixe
 @msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{v}`	axis debe ser "vertical", "horizontal" ou un ángulo en graos, non `{v}`
