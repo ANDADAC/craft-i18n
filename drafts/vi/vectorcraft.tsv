@@ -11,7 +11,10 @@
 	Any script
 page-box	Art
 	Available to all apps
+	Bleed
 page-box	Bleed
+	Bleed:
+	Bleeds
 page-box	Bounding Box
 	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.
 	Changed since added
@@ -40,6 +43,7 @@ page-box	Crop
 	Fonts you install from Browse go here, for every Craft app.
 	From each font's source, only when you install or preview a font.
 	Handwriting
+	Include Bleed
 	Index address
 	Install
 	Install for All Apps
@@ -58,7 +62,11 @@ page-box	Crop
 	Loading fonts…
 	Loading…
 	Looking for installed fonts…
+	Make all bleed settings the same
 	Make available to all apps
+	Make the bleed values differ
+	Marks and Bleed
+	Marks and Bleeds
 page-box	Media
 	Monospace
 	No fonts match
@@ -105,6 +113,7 @@ page-box	Trim
 	Update sources
 	Updating system fonts
 	Upstream: {url}
+	Use document bleed settings
 	Your system's fonts folder couldn't be updated: {error}
 	Your text
 	{list} and {n} more

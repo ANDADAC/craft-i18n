@@ -1569,6 +1569,17 @@ were written from the plain meaning of the English, most of them with a term the
 language's catalogs already use. No native speaker has reviewed them. All 204 are
 listed as Drafts in `drafts/<locale>/vectorcraft.tsv`.
 
+## Print bleed in Dutch, Bulgarian and Vietnamese (2026-12-29)
+
+33 corrected rows by @dotCooCoo, AI-assisted: in `vectorcraft.tsv`, nine in `nl` and
+10 each in `bg` and `vi`; one in `stencilcraft.tsv` of each of the three; and one in
+`pdfcraft.tsv` of `bg`. Most of the rows named the bleed, the artwork that extends
+past the cut, with a word that means something else. They now say `afloop` in `nl`, `наддаване` in
+`bg` and `tràn lề` in `vi`. Each language already had its term in another row of the
+catalogs. `Marks and Bleeds` in `nl` also said a plug instead of printer's marks. No
+native speaker has reviewed the rows. All 33 are listed as Drafts in
+`drafts/<locale>/`.
+
 ## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
 
 511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.
