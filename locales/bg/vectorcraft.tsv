@@ -395,6 +395,7 @@ file-filter	All readable files	Всички четими файлове
 	Arrow (open)	Стрелка (отворена)
 	Arrowheads:	Върхове на стрелки:
 	Art	Произведение
+page-box	Art	Илюстрация
 	Art & Illustration	Изкуство и илюстрация
 	Art and Bright Colors	Ярки цветове и илюстрация
 	Art Brush Options	Опции за артистична четка
@@ -492,6 +493,7 @@ file-filter	All readable files	Всички четими файлове
 	Black Outline	Черен контур
 	BLANK DOCUMENT PRESETS	ПРЕДВАРИТЕЛНИ НАСТРОЙКИ ЗА ПРАЗЕН ДОКУМЕНТ
 	Bleed	Изтичане
+page-box	Bleed	Изтичане
 	Bleed:	Изтичане:
 	Bleeds	Изтичания
 	Blend	Преливане
@@ -516,6 +518,7 @@ axis	Both	И двете
 	Bottom to Top	Отдолу нагоре
 	Bottom-to-Bottom Leading	Разстояние между редовете отдолу до долу
 	Bounding Box	Ограничителна рамка
+page-box	Bounding Box	Ограничителна рамка
 	Bounds	Ограничителна рамка
 	Bounds (Fill Proportionally)	Граници (пропорционално запълване)
 	Bounds (Fit Proportionally)	Граници (пропорционално напасване)
@@ -898,6 +901,7 @@ axis	Both	И двете
 	Created	Създадено
 	Created:	Създадено:
 	CRLF (Windows)	CRLF (Windows)
+page-box	Crop	Изрязване
 	Crop Image	Изрязване на изображение
 	Crop Marks	Знаци за изрязване
 	Crop To	Изрязване до
@@ -2079,6 +2083,7 @@ lighting	Light	Светлина
 @msg	Measured segment no longer exists	Измереният сегмент вече не съществува
 	Measurement Labels	Етикети за измерване
 	Media	Медия
+page-box	Media	Медия
 	Medium	Средно
 	Medium (150 ppi)	Средна (150 ppi)
 	Medium Dark	Средно тъмно
@@ -4023,6 +4028,7 @@ file-filter	Templates	Шаблони
 	Triangle (open)	Триъгълник (отворен)
 	Triangle to Bar	Триъгълник към лента
 	Trim	Изрязване
+page-box	Trim	Краен формат
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Изрязване на закритата геометрия при разширяване на оформлението. Живият преглед запазва цялата повърхност. Прозрачните бои и повърхности, надвишаващи границите на видимост, запазват всички лица.
 	Trim mark weight:	Дебелина на маркировките за изрязване:
 	Trim marks	Маркировки за изрязване

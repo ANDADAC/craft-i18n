@@ -403,6 +403,7 @@ swatch	Aqua	Aqua
 	Arrow (open)	Pijl (open)
 	Arrowheads:	Pijlpunten:
 	Art	Illustratie
+page-box	Art	Illustratie
 	Art & Illustration	Kunst & illustratie
 	Art and Bright Colors	Illustraties en heldere kleuren
 	Art Brush Options	Opties voor artpenseel
@@ -500,6 +501,7 @@ swatch	Black	Zwart
 	Black Outline	Zwarte omlijning
 	BLANK DOCUMENT PRESETS	LEGE DOCUMENTVOORINSTELLINGEN
 	Bleed	Afrulling
+page-box	Bleed	Afrulling
 	Bleed:	Afrulling:
 	Bleeds	Afrullingen
 	Blend	Vermengen
@@ -526,6 +528,7 @@ axis	Both	Beide
 	Bottom to Top	Onder naar boven
 	Bottom-to-Bottom Leading	Regelafstand van onder naar onder
 	Bounding Box	Begrenzingskader
+page-box	Bounding Box	Begrenzingskader
 	Bounds	Grenzen
 	Bounds (Fill Proportionally)	Begrenzing (proportioneel vullen)
 	Bounds (Fit Proportionally)	Begrenzing (proportioneel passend maken)
@@ -914,6 +917,7 @@ swatch	Copper	Koper
 	Created	Gemaakt
 	Created:	Aangemaakt:
 	CRLF (Windows)	CRLF (Windows)
+page-box	Crop	Uitsnede
 	Crop Image	Afbeelding bijsnijden
 	Crop Marks	Snijtekens
 	Crop To	Bijsnijden tot
@@ -2096,6 +2100,7 @@ swatch	Magenta	Magenta
 @msg	Measured segment no longer exists	Gemeten segment bestaat niet meer
 	Measurement Labels	Maatlabels
 	Media	Media
+page-box	Media	Media
 	Medium (150 ppi)	Gemiddeld (150 ppi)
 	Medium Dark	Gemiddeld donker
 	Medium Gaps	Middelgrote openingen
@@ -4057,6 +4062,7 @@ file-filter	Templates	Sjablonen
 	Triangle (open)	Driehoek (open)
 	Triangle to Bar	Driehoek naar balk
 	Trim	Afsnijden
+page-box	Trim	Snijformaat
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Bedekte geometrie wordt weggesneden bij Uiterlijk uitbreiden. Het livevoorbeeld houdt het volledige oppervlak. Transparante verven en oppervlakken die de zichtbaarheidsgrenzen overschrijden behouden alle vlakken.
 	Trim mark weight:	Bijsnijstekerdikte:
 	Trim marks	Bijsnijstekers

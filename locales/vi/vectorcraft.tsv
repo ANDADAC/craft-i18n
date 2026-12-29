@@ -351,6 +351,7 @@ file-filter	All readable files	Tất cả tệp đọc được
 	Arrow	Arrow
 	Arrowheads:	Đầu mũi tên:
 	Art	Tác phẩm
+page-box	Art	Tác phẩm
 	Art Brush Options	Tùy chọn cọ bản vẽ
 	Art using a deleted global swatch keeps its colour.	Tác phẩm dùng mẫu màu toàn cục đã xóa vẫn giữ màu của nó.
 	Artboard Options	Tùy chọn bảng vẽ
@@ -435,6 +436,7 @@ file-filter	All readable files	Tất cả tệp đọc được
 	Black and White Logo	Logo đen trắng
 	BLANK DOCUMENT PRESETS	THIẾT LẬP SẴN TÀI LIỆU TRẮNG
 	Bleed	Vùng chảy màu
+page-box	Bleed	Vùng chảy màu
 	Bleed:	Vùng chảy màu:
 	Bleeds	Vùng chảy màu
 	Blend	Hòa trộn
@@ -460,6 +462,7 @@ axis	Both	Cả hai
 	Bottom Right:	Dưới cùng bên phải:
 	Bottom to Top	Dưới lên trên
 	Bottom-to-Bottom Leading	Giãn dòng đáy đến đáy
+page-box	Bounding Box	Hộp giới hạn
 	Bounds	Giới hạn
 	Bounds (Fill Proportionally)	Giới hạn (tô tương xứng)
 	Bounds (Fit Proportionally)	Giới hạn (vừa tương xứng)
@@ -818,6 +821,7 @@ axis	Both	Cả hai
 	Create:	Tạo:
 	Created	Đã tạo
 	Created:	Ngày tạo:
+page-box	Crop	Cắt xén
 	Crop Image	Cắt xén ảnh
 	Crop Marks	Dấu cắt xén
 	Crop To	Cắt xén đến
@@ -1922,6 +1926,7 @@ lighting	Light	Đèn
 @msg	Measured segment no longer exists	Đoạn được đo không còn tồn tại
 	Measurement Labels	Nhãn đo lường
 	Media	Phương tiện
+page-box	Media	Khổ giấy
 	Medium (150 ppi)	Vừa (150 ppi)
 	Medium Dark	Vừa tối
 	Medium Gaps	Khoảng cách vừa
@@ -3749,6 +3754,7 @@ file-filter	Templates	Mẫu
 	Transpose	Chuyển vị
 	Transverse (the page a quarter turn on the paper)	Ngang (trang xoay 1/4 vòng trên giấy)
 	Trim	Cắt xén
+page-box	Trim	Khổ thành phẩm
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Cắt bỏ hình học bị che khi Mở rộng diện mạo. Xem trước trực tiếp giữ toàn bộ bề mặt. Sơn trong suốt và bề mặt vượt quá giới hạn hiển thị giữ nguyên tất cả các mặt.
 	Trim mark weight:	Độ dày dấu cắt:
 	Trim marks	Dấu cắt
