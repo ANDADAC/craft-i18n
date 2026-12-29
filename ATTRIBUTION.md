@@ -1558,6 +1558,17 @@ which had none. The correction is `Sample` in `sv`, which was a verb. No native
 speaker has reviewed them. `Sample` stays listed as a Draft in
 `drafts/sv/vectorcraft.tsv`; a draft list can't name the 32 `@id` rows.
 
+## VectorCraft: the Crop To menu's page boxes in 34 languages (2026-12-29)
+
+204 new rows with the context `page-box` in `vectorcraft.tsv` by @dotCooCoo,
+AI-assisted, for the six choices of the Crop To menu in the PDF import dialog:
+Bounding Box, Art, Crop, Trim, Bleed and Media. The languages are those of the
+Fonts panel rows above. The context marks these labels as regions of a PDF page,
+because the app uses the same English words elsewhere with other meanings. The rows
+were written from the plain meaning of the English, most of them with a term the
+language's catalogs already use. No native speaker has reviewed them. All 204 are
+listed as Drafts in `drafts/<locale>/vectorcraft.tsv`.
+
 ## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
 
 511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.
