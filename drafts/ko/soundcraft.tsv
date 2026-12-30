@@ -1,0 +1,329 @@
+# Drafts of locales/ko/soundcraft.tsv: rows not yet accepted by a Reviewer.
+	0 dB
+	1 bar
+	1 frame
+	1 sample
+	1 second
+	1 track
+	1/16 note
+	1/2 frame
+	1/2 note
+	1/32 note
+	1/4 frame
+	1/4 note
+	1/64 note
+	1/8 note
+	10 ms
+	10 samples
+	100 ms
+	100 samples
+	1000 samples
+	10000 samples
+	16-bit
+	2 samples
+	24-bit
+	32-bit float
+	5 frames
+	About SoundCraft
+	Add Automation Breakpoint
+	Add Key Change...
+	Add MIDI Note
+	Add Note
+	All Automation
+	All devices
+	All Marker Rulers
+	All MIDI
+	All MIDI Notes Off
+	Assign Send
+	Assign to VCA
+	Audio Device
+	Audio Track
+	Audio...
+	Auto Rename...
+	Auto Rename…
+	Automation
+	Automation Follows Edit
+	Automation Mode
+	Automation mode
+	Automation mode for {}
+	Bars|Beats
+	Beat Analysis
+	Big Counter
+	Bounce Mix...
+	Bounce Mix…
+	Bounce Stems...
+	Bounce...
+	Built-in
+	Bus
+	Bypass
+	Bypass Insert
+	Bypass Inserts
+	Can't Redo
+	Can't Undo
+	Center Playhead
+	Change Duration...
+	Change Meter...
+	Change Track Width
+	Change Velocity...
+	Channel Name
+	Check for Updates…
+	Chords
+	Chorus
+	Clear All Clip Indicators
+	Clear All Mutes
+	Clear All Solos
+	Clear Automation
+	Clear Clips
+	Click/Countoff...
+	Clip
+	Clip Color
+	Clip Effects
+	Clip Gain
+	Clip Gain Info
+	Clip Gain Line
+	Clip Groups...
+	Clip List
+	CLIPS
+	Clips
+	Close folder
+	Close Plugin Editor
+	Close Session
+	Close Window
+	Color Palette
+	COMMENTS
+	Comments for {}
+	Convert Clip Gain to Volume Automation
+	Convert Volume Automation to Clip Gain
+	Copy to Send...
+	Count Off
+	Create Click Track
+	Create New Playlists when Loop Recording
+	Cutoff
+	Decrease Track Height
+	Delay
+	Delay Compensation
+	Delete Notes
+	Delete Unused Playlists
+	Disk Usage
+	Drums
+	Duplicate Playlist
+	Duplicate...
+	Edit Note
+	EQ
+	EQ Curve
+	Export Clip Groups...
+	Export Clips as Files...
+	Fast Forward
+	Fit to Window
+	Freeze
+	Gain
+	Go to End
+	Go to End (End)
+	Go to Next Marker
+	Go to Previous Marker
+	GRID
+	Grid Value
+	Group...
+	GROUPS
+	Half-Speed Playback
+	Hide automation
+	Hide Track
+	I/O
+	I/O Setup
+	Increase Track Height
+	Input
+	Input for {}
+	Input Monitoring
+	Input monitoring
+	Input monitoring for {}
+	Input Quantize...
+	Insert Plugin
+	Insert Time...
+	Insertion Follows Playback
+	INSERTS A-E
+	Inserts A-E
+	INSERTS F-J
+	Inserts F-J
+	INSTRUMENT
+	Instrument
+	Instrument for {}
+	Instrument Track
+	Instruments
+	Keyboard Shortcuts...
+	Levels of Undo
+	Link Timeline and Edit Selection
+	Link Track and Edit Selection
+	Load Track Preset
+	Loop Playback
+	Loop Playback (Cmd+Shift+L)
+	Loop Record
+	Low Latency Monitoring
+	Main Counter
+	Main output
+	Markers
+	media offline
+	MEMORY LOCATIONS
+	Memory Locations
+	MIDI
+	MIDI EDITOR
+	MIDI Editor
+	MIDI Event List
+	MIDI input
+	MIDI Keyboard
+	MIDI Thru
+	Min:Secs
+	Mix
+	Mix in Separate Window
+	Move Notes
+	Move to Folder
+	Move to New Folder...
+	Mute
+	Mute for {}
+	Mute send
+	Mute Sends
+	New Group…
+	New Memory Location
+	New MIDI Clip
+	New Playlist
+	New Tracks…
+	New Tracks… ({})
+	New...
+	no audio engine
+	No Audio Units found
+	No CLAP plugins found
+	no group
+	no input
+	no insert
+	no instrument
+	No matches
+	No MIDI input device found
+	no output
+	No Scrolling
+	No VST3 plugins found
+	nothing is selected
+	Nudge Clip Gain Down
+	Nudge Clip Gain Up
+	Open folder
+	Open Plugin Editor
+	Open Session...
+	Output for {}
+	Output Meters
+	Pan
+	Phase Invert
+	Pitch Shift
+	Play (Space)
+	Play/Stop
+	Playback Engine
+	Playback Engine...
+	Playlists
+	Post-roll
+	Pre-fader
+	Pre-Fader Metering
+	Pre-roll
+	Punch Recording
+	Quantize to Grid
+	Quantize...
+	Quit
+	Record
+	Record (F12 or Cmd+Space)
+	Record Enable
+	Record enable
+	Record enable for {}
+	Recover Unsaved Work
+	Redo {l}
+	Remove Duplicate Notes
+	Remove from Folder
+	Remove Insert
+	Remove Send
+	Remove send
+	Remove Tempo Change
+	Rename bus…
+	Rename Track
+	Rename...
+	Reset Panel Layout
+	Return to Zero
+	Return to Zero (Home)
+	Reverb
+	Revert Session to Saved...
+	Rewind
+	Sampler
+	Samples
+	Save As Template...
+	Save Session
+	Save Session As...
+	Save Session Copy In...
+	Save Track Preset...
+	Scan CLAP
+	Scan VST3
+	Score Editor
+	Search inputs…
+	Search instruments…
+	Search outputs…
+	Search plugins…
+	Send Level
+	Send level
+	Send level fader
+	SENDS A-E
+	Sends A-E
+	SENDS F-J
+	Sends F-J
+	Session
+	Session Info
+	Set Pan
+	Set Volume
+	Setup
+	Show Grid Lines
+	Show grid lines
+	Show volume automation
+	Snap to
+	Solo
+	Solo for {}
+	Solo Mode
+	Split into Mono
+	Stereo
+	Stop (Space)
+	Stop recording first
+	Sync Point
+	System Usage
+	Tempo
+	Tempo (BPM)
+	Tempo Change
+	Tempo Editor
+	Tempo Sync
+	the session has no tracks
+	the session has not been saved
+	Time Stretch
+	Track
+	Track Color
+	Track Comments
+	Track Height
+	Track Input
+	Track List
+	Track Number
+	Track options
+	Track Output
+	Track View
+	Track view for {}
+	TRACKS
+	Tracks
+	Transpose...
+	Triplet
+	UNDO HISTORY
+	Undo History
+	Undo {l}
+	Unfreeze
+	Ungroup All
+	Unknown vendor
+	unsaved changes
+	Waveforms
+	Whole note
+	Zoom to Selection
+	{bars} bars
+	{name} (not connected)
+	{name} clip preview
+	{name} send level
+	{n} tracks
+	{} folder: {}
+	{} pan {}
+	{} volume
+	🔍 Find clips

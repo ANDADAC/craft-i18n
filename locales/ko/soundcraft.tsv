@@ -1,0 +1,341 @@
+# 한국어 (ko) interface catalog for SoundCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	0 dB	0 dB
+	1 bar	1마디
+	1 frame	1프레임
+	1 sample	1샘플
+	1 second	1초
+	1 track	트랙 1개
+	1/16 note	16분음표
+	1/2 frame	1/2프레임
+	1/2 note	2분음표
+	1/32 note	32분음표
+	1/4 frame	1/4프레임
+	1/4 note	4분음표
+	1/64 note	64분음표
+	1/8 note	8분음표
+	10 ms	10 ms
+	10 samples	10샘플
+	100 ms	100 ms
+	100 samples	100샘플
+	1000 samples	1000샘플
+	10000 samples	10000샘플
+	16-bit	16비트
+	2 samples	2샘플
+	24-bit	24비트
+	32-bit float	32비트 부동소수점
+	5 frames	5프레임
+	About SoundCraft	SoundCraft 정보
+	Add Automation Breakpoint	오토메이션 포인트 추가
+	Add Key Change...	조표 변경 추가...
+	Add MIDI Note	MIDI 노트 추가
+	Add Note	노트 추가
+	All Automation	모든 오토메이션
+	All devices	모든 장치
+	All Marker Rulers	모든 마커 눈금자
+	All MIDI	모든 MIDI
+	All MIDI Notes Off	모든 MIDI 노트 끄기
+	Assign Send	센드 할당
+	Assign to VCA	VCA에 할당
+	Audio Device	오디오 장치
+	Audio Track	오디오 트랙
+	Audio...	오디오...
+	Auto Rename...	자동 이름 변경...
+	Auto Rename…	자동 이름 변경…
+	Automation	오토메이션
+	Automation Follows Edit	오토메이션이 편집을 따라감
+	Automation Mode	오토메이션 모드
+	Automation mode	오토메이션 모드
+	Automation mode for {}	{}의 오토메이션 모드
+	Bars|Beats	마디|박자
+	Beat Analysis	박자 분석
+	Big Counter	큰 카운터
+	Bounce Mix...	믹스 바운스...
+	Bounce Mix…	믹스 바운스…
+	Bounce Stems...	스템 바운스...
+	Bounce...	바운스...
+	Built-in	내장
+	Bus	버스
+	Bypass	바이패스
+	Bypass Insert	인서트 바이패스
+	Bypass Inserts	인서트 바이패스
+	Can't Redo	다시 실행할 수 없음
+	Can't Undo	실행 취소할 수 없음
+	Center Playhead	재생 헤드 가운데 고정
+	Change Duration...	길이 변경...
+	Change Meter...	박자표 변경...
+	Change Track Width	트랙 너비 변경
+	Change Velocity...	벨로시티 변경...
+	Channel Name	채널 이름
+	Check for Updates…	업데이트 확인…
+	Chords	코드
+	Chorus	코러스
+	Clear All Clip Indicators	모든 클리핑 표시 지우기
+	Clear All Mutes	모든 음소거 해제
+	Clear All Solos	모든 솔로 해제
+	Clear Automation	오토메이션 지우기
+	Clear Clips	클립 지우기
+	Click/Countoff...	클릭/카운트오프...
+	Clip	클립
+	Clip Color	클립 색상
+	Clip Effects	클립 이펙트
+	Clip Gain	클립 게인
+	Clip Gain Info	클립 게인 정보
+	Clip Gain Line	클립 게인 선
+	Clip Groups...	클립 그룹...
+	Clip List	클립 목록
+	CLIPS	클립
+	Clips	클립
+	Close folder	폴더 접기
+	Close Plugin Editor	플러그인 편집기 닫기
+	Close Session	세션 닫기
+	Close Window	창 닫기
+	Color Palette	색상 팔레트
+	COMMENTS	메모
+	Comments for {}	{}의 메모
+	Convert Clip Gain to Volume Automation	클립 게인을 볼륨 오토메이션으로 변환
+	Convert Volume Automation to Clip Gain	볼륨 오토메이션을 클립 게인으로 변환
+	Copy to Send...	센드로 복사...
+	Count Off	카운트오프
+	Create Click Track	클릭 트랙 만들기
+	Create New Playlists when Loop Recording	반복 녹음할 때 새 플레이리스트 만들기
+	Cutoff	컷오프
+	Decrease Track Height	트랙 높이 줄이기
+	Delay	딜레이
+	Delay Compensation	지연 보정
+	Delete Notes	노트 삭제
+	Delete Unused Playlists	사용하지 않는 플레이리스트 삭제
+	Disk Usage	디스크 사용량
+	Drums	드럼
+	Duplicate Playlist	플레이리스트 복제
+	Duplicate...	복제...
+	Edit Note	노트 편집
+	EQ	EQ
+	EQ Curve	EQ 곡선
+	Export Clip Groups...	클립 그룹 내보내기...
+	Export Clips as Files...	클립을 파일로 내보내기...
+	Fast Forward	빨리 감기
+	Fit to Window	창에 맞추기
+	Freeze	프리즈
+	Gain	게인
+	Go to End	끝으로 이동
+	Go to End (End)	끝으로 이동 (End)
+	Go to Next Marker	다음 마커로 이동
+	Go to Previous Marker	이전 마커로 이동
+	GRID	그리드
+	Grid Value	그리드 값
+	Group...	그룹...
+	GROUPS	그룹
+	Half-Speed Playback	절반 속도 재생
+	Hide automation	오토메이션 숨기기
+	Hide Track	트랙 숨기기
+	I/O	I/O
+	I/O Setup	I/O 설정
+	Increase Track Height	트랙 높이 늘리기
+	Input	입력
+	Input for {}	{}의 입력
+	Input Monitoring	입력 모니터링
+	Input monitoring	입력 모니터링
+	Input monitoring for {}	{}의 입력 모니터링
+	Input Quantize...	입력 퀀타이즈...
+	Insert Plugin	플러그인 삽입
+	Insert Time...	시간 삽입...
+	Insertion Follows Playback	삽입 지점이 재생을 따라감
+	INSERTS A-E	인서트 A-E
+	Inserts A-E	인서트 A-E
+	INSERTS F-J	인서트 F-J
+	Inserts F-J	인서트 F-J
+	INSTRUMENT	악기
+	Instrument	악기
+	Instrument for {}	{}의 악기
+	Instrument Track	악기 트랙
+	Instruments	악기
+	Keyboard Shortcuts...	키보드 단축키...
+	Levels of Undo	실행 취소 단계 수
+	Link Timeline and Edit Selection	타임라인 선택과 편집 선택 연결
+	Link Track and Edit Selection	트랙 선택과 편집 선택 연결
+	Load Track Preset	트랙 프리셋 불러오기
+	Loop Playback	반복 재생
+	Loop Playback (Cmd+Shift+L)	반복 재생 (Cmd+Shift+L)
+	Loop Record	반복 녹음
+	Low Latency Monitoring	저지연 모니터링
+	Main Counter	기본 카운터
+	Main output	메인 출력
+	Markers	마커
+	media offline	미디어 오프라인
+	MEMORY LOCATIONS	위치 메모리
+	Memory Locations	위치 메모리
+	MIDI	MIDI
+	MIDI EDITOR	MIDI 편집기
+	MIDI Editor	MIDI 편집기
+	MIDI Event List	MIDI 이벤트 목록
+	MIDI input	MIDI 입력
+	MIDI Keyboard	MIDI 키보드
+	MIDI Thru	MIDI 스루
+	Min:Secs	분:초
+	Mix	믹스
+	Mix in Separate Window	믹스를 별도 창으로 열기
+	Move Notes	노트 이동
+	Move to Folder	폴더로 이동
+	Move to New Folder...	새 폴더로 이동...
+	Mute	음소거
+	Mute for {}	{} 음소거
+	Mute send	센드 음소거
+	Mute Sends	센드 음소거
+	New Group…	새 그룹…
+	New Memory Location	새 위치 메모리
+	New MIDI Clip	새 MIDI 클립
+	New Playlist	새 플레이리스트
+	New Tracks…	새 트랙…
+	New Tracks… ({})	새 트랙… ({})
+	New...	새로 만들기...
+	no audio engine	오디오 엔진 없음
+	No Audio Units found	Audio Units를 찾을 수 없음
+	No CLAP plugins found	CLAP 플러그인을 찾을 수 없음
+	no group	그룹 없음
+	no input	입력 없음
+	no insert	인서트 없음
+	no instrument	악기 없음
+	No matches	일치하는 항목 없음
+	No MIDI input device found	MIDI 입력 장치를 찾을 수 없음
+	no output	출력 없음
+	No Scrolling	스크롤 안 함
+	No VST3 plugins found	VST3 플러그인을 찾을 수 없음
+	nothing is selected	선택한 항목 없음
+	Nudge Clip Gain Down	클립 게인 조금 내리기
+	Nudge Clip Gain Up	클립 게인 조금 올리기
+	Open folder	폴더 펼치기
+	Open Plugin Editor	플러그인 편집기 열기
+	Open Session...	세션 열기...
+	Output for {}	{}의 출력
+	Output Meters	출력 미터
+	Pan	팬
+	Phase Invert	위상 반전
+	Pitch Shift	피치 시프트
+	Play (Space)	재생 (Space)
+	Play/Stop	재생/정지
+	Playback Engine	재생 엔진
+	Playback Engine...	재생 엔진...
+	Playlists	플레이리스트
+	Post-roll	포스트롤
+	Pre-fader	프리 페이더
+	Pre-Fader Metering	프리 페이더 미터링
+	Pre-roll	프리롤
+	Punch Recording	펀치 녹음
+	Quantize to Grid	그리드에 퀀타이즈
+	Quantize...	퀀타이즈...
+	Quit	종료
+	Record	녹음
+	Record (F12 or Cmd+Space)	녹음 (F12 또는 Cmd+Space)
+	Record Enable	녹음 대기
+	Record enable	녹음 대기
+	Record enable for {}	{} 녹음 대기
+	Recover Unsaved Work	저장하지 않은 작업 복구
+	Redo {l}	{l} 다시 실행
+	Remove Duplicate Notes	중복 노트 제거
+	Remove from Folder	폴더에서 제거
+	Remove Insert	인서트 제거
+	Remove Send	센드 제거
+	Remove send	센드 제거
+	Remove Tempo Change	템포 변경 제거
+	Rename bus…	버스 이름 변경…
+	Rename Track	트랙 이름 변경
+	Rename...	이름 변경...
+	Reset Panel Layout	패널 배치 초기화
+	Return to Zero	처음으로 이동
+	Return to Zero (Home)	처음으로 이동 (Home)
+	Reverb	리버브
+	Revert Session to Saved...	저장된 세션으로 되돌리기...
+	Rewind	되감기
+	Sampler	샘플러
+	Samples	샘플
+	Save As Template...	템플릿으로 저장...
+	Save Session	세션 저장
+	Save Session As...	세션을 다른 이름으로 저장...
+	Save Session Copy In...	세션 사본 저장...
+	Save Track Preset...	트랙 프리셋 저장...
+	Scan CLAP	CLAP 검색
+	Scan VST3	VST3 검색
+	Score Editor	악보 편집기
+	Search inputs…	입력 검색…
+	Search instruments…	악기 검색…
+	Search outputs…	출력 검색…
+	Search plugins…	플러그인 검색…
+	Send Level	센드 레벨
+	Send level	센드 레벨
+	Send level fader	센드 레벨 페이더
+	SENDS A-E	센드 A-E
+	Sends A-E	센드 A-E
+	SENDS F-J	센드 F-J
+	Sends F-J	센드 F-J
+	Session	세션
+	Session Info	세션 정보
+	Set Pan	팬 설정
+	Set Volume	볼륨 설정
+	Setup	설정
+	Show Grid Lines	그리드 선 표시
+	Show grid lines	그리드 선 표시
+	Show volume automation	볼륨 오토메이션 표시
+	Snap to	맞추기
+	Solo	솔로
+	Solo for {}	{} 솔로
+	Solo Mode	솔로 모드
+	Split into Mono	모노로 나누기
+	Stereo	스테레오
+	Stop (Space)	정지 (Space)
+	Stop recording first	먼저 녹음을 정지하세요
+	Sync Point	동기 지점
+	System Usage	시스템 사용량
+	Tempo	템포
+	Tempo (BPM)	템포 (BPM)
+	Tempo Change	템포 변경
+	Tempo Editor	템포 편집기
+	Tempo Sync	템포 동기화
+	the session has no tracks	세션에 트랙이 없음
+	the session has not been saved	세션을 저장하지 않음
+	Time Stretch	타임 스트레치
+	Track	트랙
+	Track Color	트랙 색상
+	Track Comments	트랙 메모
+	Track Height	트랙 높이
+	Track Input	트랙 입력
+	Track List	트랙 목록
+	Track Number	트랙 번호
+	Track options	트랙 옵션
+	Track Output	트랙 출력
+	Track View	트랙 보기
+	Track view for {}	{}의 트랙 보기
+	TRACKS	트랙
+	Tracks	트랙
+	Transpose...	조옮김...
+	Triplet	셋잇단음표
+	UNDO HISTORY	실행 취소 기록
+	Undo History	실행 취소 기록
+	Undo {l}	{l} 실행 취소
+	Unfreeze	프리즈 해제
+	Ungroup All	모두 그룹 해제
+	Unknown vendor	알 수 없는 제조사
+	unsaved changes	저장하지 않은 변경 사항
+	Waveforms	파형
+	Whole note	온음표
+	Zoom to Selection	선택 영역에 맞춰 확대
+	{bars} bars	{bars}마디
+	{name} (not connected)	{name} (연결되지 않음)
+	{name} clip preview	{name} 클립 미리보기
+	{name} send level	{name} 센드 레벨
+	{n} tracks	트랙 {n}개
+	{} folder: {}	{} 폴더: {}
+	{} pan {}	{} 팬 {}
+	{} volume	{} 볼륨
+	🔍 Find clips	🔍 클립 찾기
